@@ -1,0 +1,6 @@
+{
+  "name": "Livinsea Asia",
+  "description": "Livinsea Asia — Seafood QC & Sourcing Services, Pediatric Dental Care, and Miswak Toothbrush in Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
