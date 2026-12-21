@@ -2,27 +2,29 @@ export type Language = 'en' | 'id';
 export type PageView = 'home' | 'seafood' | 'dental' | 'miswak';
 export type DivisionKey = 'seafood' | 'dental' | 'miswak';
 
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 export const ASSETS = {
   // Original archived brand assets from livinseaasia.com
-  brandHeader: '/src/assets/images/original/livinsea-header.png',
-  brandEmblem: '/src/assets/images/original/livinsea-emblem.png',
-  logoSeafood: '/src/assets/images/original/logo-udang.png',
-  logoDental: '/src/assets/images/original/logo-gigi.png',
-  logoMiswak: '/src/assets/images/original/logo-miswak-bundar.png',
-  miswakTitleWordmark: '/assets/aistudio/Screenshot_2026-12-21_at_12.31.59_PM_bd391379.png',
+  brandHeader: asset('src/assets/images/original/livinsea-header.png'),
+  brandEmblem: asset('src/assets/images/original/livinsea-emblem.png'),
+  logoSeafood: asset('src/assets/images/original/logo-udang.png'),
+  logoDental: asset('src/assets/images/original/logo-gigi.png'),
+  logoMiswak: asset('src/assets/images/original/logo-miswak-bundar.png'),
+  miswakTitleWordmark: asset('assets/aistudio/Screenshot_2026-12-21_at_12.31.59_PM_bd391379.png'),
   // HD 4:3 recreated card photos matching the original livinseaasia.com imagery
-  cardSeafoodQc: '/assets/aistudio/image_5495003c.png',
-  cardSeafoodSupplier: '/src/assets/images/seafood_supplier_hd_1797828124053.jpg',
-  cardSeafoodProject: '/src/assets/images/seafood_project_hd_1797828124339.jpg',
-  cardDentalEducation: '/src/assets/images/dental_edukasi_hd_1797828125952.jpg',
-  cardDentalTreatment: '/src/assets/images/dental_tindakan_hd_1797828125510.jpg',
-  cardDentalMaintenance: '/src/assets/images/dental_perawatan_hd_1797828148031.jpg',
-  cardMiswakFirst: '/src/assets/images/miswak_first_hd_1797828145871.jpg',
-  cardMiswakTravel: '/src/assets/images/miswak_travel_hd_1797828149432.jpg',
-  cardMiswakCharity: '/src/assets/images/miswak_charity_hd_1797828150075.jpg',
-  aboutSeafoodQc: '/src/assets/images/seafood_supplier_hd_1797828124053.jpg',
-  aboutDentalSuite: '/src/assets/images/dental_edukasi_hd_1797828125952.jpg',
-  divisionMiswakPhoto: '/src/assets/images/miswak_first_hd_1797828145871.jpg',
+  cardSeafoodQc: asset('assets/aistudio/image_5495003c.png'),
+  cardSeafoodSupplier: asset('src/assets/images/seafood_supplier_hd_1797828124053.jpg'),
+  cardSeafoodProject: asset('src/assets/images/seafood_project_hd_1797828124339.jpg'),
+  cardDentalEducation: asset('src/assets/images/dental_edukasi_hd_1797828125952.jpg'),
+  cardDentalTreatment: asset('src/assets/images/dental_tindakan_hd_1797828125510.jpg'),
+  cardDentalMaintenance: asset('src/assets/images/dental_perawatan_hd_1797828148031.jpg'),
+  cardMiswakFirst: asset('src/assets/images/miswak_first_hd_1797828145871.jpg'),
+  cardMiswakTravel: asset('src/assets/images/miswak_travel_hd_1797828149432.jpg'),
+  cardMiswakCharity: asset('src/assets/images/miswak_charity_hd_1797828150075.jpg'),
+  aboutSeafoodQc: asset('src/assets/images/seafood_supplier_hd_1797828124053.jpg'),
+  aboutDentalSuite: asset('src/assets/images/dental_edukasi_hd_1797828125952.jpg'),
+  divisionMiswakPhoto: asset('src/assets/images/miswak_first_hd_1797828145871.jpg'),
 } as const;
 
 export const CONTACT_INFO = {
