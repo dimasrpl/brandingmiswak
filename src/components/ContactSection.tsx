@@ -73,15 +73,6 @@ export function ContactSection({ lang, t, quotaExceeded }: ContactSectionProps) 
                   <WhatsAppIcon className="w-5 h-5 shrink-0" />
                   <span>{t.contactSection.whatsappButtonLabel}</span>
                 </a>
-                <a
-                  href={`mailto:${CONTACT_INFO.emailMiswak}`}
-                  className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-950 transition-colors"
-                >
-                  <Mail className="w-4 h-4 text-[#0284C7] shrink-0" aria-hidden="true" />
-                  <span>
-                    {t.contactSection.miswakEmailLabel} {CONTACT_INFO.emailMiswak}
-                  </span>
-                </a>
               </div>
             </div>
           </div>

@@ -21,7 +21,7 @@ export const ASSETS = {
   cardDentalMaintenance: asset('src/assets/images/dental_perawatan_hd_1797828148031.jpg'),
   cardMiswakFirst: asset('src/assets/images/miswak_first_hd_1797828145871.jpg'),
   cardMiswakTravel: asset('src/assets/images/miswak_travel_hd_1797828149432.jpg'),
-  cardMiswakCharity: asset('src/assets/images/miswak_charity_hd_1797828150075.jpg'),
+  cardMiswakCharity: asset('src/assets/images/miswak_charity_hd_blur.jpg'),
   aboutSeafoodQc: asset('src/assets/images/seafood_supplier_hd_1797828124053.jpg'),
   aboutDentalSuite: asset('src/assets/images/dental_edukasi_hd_1797828125952.jpg'),
   divisionMiswakPhoto: asset('src/assets/images/miswak_first_hd_1797828145871.jpg'),
@@ -29,7 +29,6 @@ export const ASSETS = {
 
 export const CONTACT_INFO = {
   emailSeafood: 'indonesia@livinseaasia.com',
-  emailMiswak: 'miswak.id@livinseaasia.com',
   whatsappDisplay: '081216382775',
   whatsappInternational: '6281216382775',
   whatsappSeafoodDisplay: '+62 811-5814-788',
@@ -110,7 +109,6 @@ export interface TranslationContent {
     dentalMiswakDesc: string;
     whatsappButtonLabel: string;
     whatsappCombinedMessage: string;
-    miswakEmailLabel: string;
     addressTitle: string;
     mapTitle: string;
     getDirections: string;
@@ -253,7 +251,6 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
         hasClinicMap: true,
         whatsAppLabel: 'Chat via WhatsApp',
         whatsAppMessage: 'Hello, I would like to get more information about Miswak Toothbrush.',
-        email: CONTACT_INFO.emailMiswak,
         columns: [
           {
             title: 'First in the World',
@@ -294,7 +291,6 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       whatsappButtonLabel: 'WhatsApp Admin · 081216382775',
       whatsappCombinedMessage:
         'Hello, I would like to get more information about Pediatric Dental Care / Miswak Toothbrush.',
-      miswakEmailLabel: 'Miswak Email:',
       addressTitle: 'Clinic Location & Directions',
       mapTitle: 'Livinsea Pediatric Dental Care Google Maps Location',
       getDirections: 'Get Directions',
@@ -437,7 +433,6 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
         whatsAppLabel: 'Chat via WhatsApp',
         whatsAppMessage:
           'Halo, saya ingin mendapatkan informasi lebih lanjut mengenai Miswak Toothbrush.',
-        email: CONTACT_INFO.emailMiswak,
         columns: [
           {
             title: 'Pertama di Dunia',
@@ -478,7 +473,6 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       whatsappButtonLabel: 'WhatsApp Admin · 081216382775',
       whatsappCombinedMessage:
         'Halo, saya ingin mendapatkan informasi lebih lanjut mengenai Pediatric Dental Care / Miswak Toothbrush.',
-      miswakEmailLabel: 'Email Miswak:',
       addressTitle: 'Lokasi Klinik & Petunjuk Arah',
       mapTitle: 'Peta Lokasi Google Maps Livinsea Pediatric Dental Care',
       getDirections: 'Petunjuk Arah',
