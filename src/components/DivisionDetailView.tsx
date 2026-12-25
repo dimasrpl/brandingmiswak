@@ -72,7 +72,7 @@ export function DivisionDetailView({
       {/* Original 3-Column Service Content Layout with Card Images */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 border-t border-slate-100">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-          {division.columns.map((col, idx) => (
+          {division.columns.map((col) => (
             <article
               key={col.title}
               className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 text-center flex flex-col items-center shadow-xs hover:shadow-sm transition-shadow"
@@ -86,9 +86,6 @@ export function DivisionDetailView({
                   className="w-full h-full object-cover object-center"
                 />
               </div>
-              <span className="text-xs font-semibold text-[#0284C7] tabular-nums mb-1.5">
-                0{idx + 1}.
-              </span>
               <h2 className="font-display text-lg sm:text-xl font-bold text-slate-950 mb-2.5">
                 {col.title}
               </h2>
